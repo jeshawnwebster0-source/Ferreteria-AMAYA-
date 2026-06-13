@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Ferretería AMAYA — Catálogo de materiales de construcción, herramientas, electricidad, fontanería y pinturas en Bluefields, Nicaragua."/>
+<meta name="keywords" content="ferretería Bluefields, materiales construcción Nicaragua, herramientas Bluefields, cemento Bluefields, Ferretería AMAYA"/>
+<title>Ferretería AMAYA — Catálogo y Lista de Precios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --red:    #A92C2C;
+    --red-dk: #8B2020;
+    --amber:  #E7A96A;
+    --bg:     #F2F0ED;
+    --iron:   #2E2E2E;
+    --white:  #FFFFFF;
+    --border: #D8D4CE;
+    --muted:  #7A7570;
+    --card:   #FFFFFF;
+    --green:  #25D366;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--iron);
+    padding-bottom: 110px;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--red);
+    color: var(--white);
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    position: sticky;
+    top: 0; z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  }
+
+  /* Logo SVG inline */
+  .logo-mark { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .logo-text {
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .logo-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 26px; letter-spacing: 3px; color: var(--white); line-height: 1;
+  }
+  .logo-name span { color: var(--amber); }
+  .logo-sub {
+    font-size: 9px; color: rgba(255,255,255,0.55);
+    letter-spacing: 2px; text-transform: uppercase;
+  }
+
+  .header-right {
+    display: flex; align-items: center; gap: 16px;
+  }
+  .header-tagline {
+    font-size: 11px; color: rgba(255,255,255,0.5);
+    letter-spacing: 1.5px; text-transform: uppercase;
+    display: none;
+  }
+  @media(min-width:640px){ .header-tagline { display: block; } }
+
+  .nav-links-header {
+    display: none; gap: 20px; list-style: none;
+  }
+  @media(min-width:900px){ .nav-links-header { display: flex; } }
+  .nav-links-header a {
+    font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.75);
+    text-decoration: none; letter-spacing: 0.5px; text-transform: uppercase;
+    transition: color 0.15s;
+  }
+  .nav-links-header a:hover { color: var(--amber); }
+
+  .nav-wa {
+    background: var(--green); color: white;
+    padding: 7px 14px; border-radius: 6px;
+    font-size: 12px; font-weight: 700; text-decoration: none;
+    display: flex; align-items: center; gap: 6px;
+    transition: background 0.15s;
+  }
+  .nav-wa:hover { background: #1ebe5d; }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--red);
+    color: var(--white);
+    padding: 44px 24px 52px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; top: -60px; right: -60px;
+    width: 260px; height: 260px; border-radius: 50%;
+    background: rgba(231,169,106,0.12);
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute; bottom: -40px; left: -40px;
+    width: 180px; height: 180px; border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+    pointer-events: none;
+  }
+  .hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(40px, 9vw, 78px);
+    letter-spacing: 3px; line-height: 1;
+    margin-bottom: 12px;
+    position: relative; z-index: 1;
+  }
+  .hero h1 em { color: var(--amber); font-style: normal; }
+  .hero p {
+    font-size: 15px; color: rgba(255,255,255,0.72);
+    max-width: 480px; margin: 0 auto 28px; line-height: 1.65;
+    position: relative; z-index: 1;
+  }
+  .hero-actions {
+    display: flex; flex-wrap: wrap; gap: 12px;
+    justify-content: center; margin-bottom: 28px;
+    position: relative; z-index: 1;
+  }
+  .hero-btn {
+    padding: 11px 22px; border-radius: 6px;
+    font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 700;
+    cursor: pointer; text-decoration: none; display: inline-flex;
+    align-items: center; gap: 7px; letter-spacing: 0.5px;
+    text-transform: uppercase; transition: background 0.15s, transform 0.15s;
+    border: none;
+  }
+  .hero-btn-wa { background: var(--green); color: white; }
+  .hero-btn-wa:hover { background: #1ebe5d; }
+  .hero-btn-outline { background: transparent; color: white; border: 1.5px solid rgba(255,255,255,0.5); }
+  .hero-btn-outline:hover { border-color: var(--amber); color: var(--amber); }
+
+  .search-bar {
+    display: flex; max-width: 440px;
+    margin: 0 auto; border-radius: 6px; overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+    position: relative; z-index: 1;
+  }
+  .search-bar input {
+    flex: 1; padding: 13px 16px; border: none;
+    font-family: 'Inter', sans-serif; font-size: 14px;
+    outline: none; background: var(--white); color: var(--iron);
+  }
+  .search-bar button {
+    padding: 13px 22px; background: var(--amber);
+    border: none; color: var(--white); font-weight: 700;
+    font-size: 13px; letter-spacing: 0.5px; cursor: pointer;
+    font-family: 'Inter', sans-serif; text-transform: uppercase;
+    transition: background 0.15s;
+  }
+  .search-bar button:hover { background: #d08a40; }
+
+  /* ── STATS STRIP ── */
+  .stats-strip {
+    background: var(--iron);
+    display: flex; justify-content: center; flex-wrap: wrap; gap: 0;
+    border-bottom: 2px solid var(--amber);
+  }
+  .stat-pill {
+    padding: 14px 32px; text-align: center;
+    border-right: 1px solid rgba(255,255,255,0.08);
+  }
+  .stat-pill:last-child { border-right: none; }
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px; color: var(--amber); letter-spacing: 1px; line-height: 1;
+  }
+  .stat-lbl {
+    font-size: 10px; color: rgba(255,255,255,0.5);
+    text-transform: uppercase; letter-spacing: 1.5px; margin-top: 2px;
+  }
+
+  /* ── TABS ── */
+  .tabs-wrap {
+    background: var(--white);
+    border-bottom: 2px solid var(--border);
+    position: sticky; top: 64px; z-index: 90;
+  }
+  .tabs {
+    display: flex; overflow-x: auto; scrollbar-width: none;
+    max-width: 1100px; margin: 0 auto; padding: 0 16px;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab-btn {
+    padding: 14px 20px; border: none; background: transparent;
+    font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 700;
+    color: var(--muted); cursor: pointer; white-space: nowrap;
+    border-bottom: 3px solid transparent; margin-bottom: -2px;
+    text-transform: uppercase; letter-spacing: 0.7px; transition: color 0.15s, border-color 0.15s;
+  }
+  .tab-btn:hover { color: var(--red); }
+  .tab-btn.active { color: var(--red); border-bottom-color: var(--amber); }
+
+  /* ── MAIN ── */
+  main { max-width: 1100px; margin: 0 auto; padding: 28px 20px 20px; }
+
+  .section-label {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px; letter-spacing: 2px; color: var(--red);
+    margin-bottom: 16px; padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .section-label .count {
+    font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 600;
+    background: var(--bg); color: var(--muted); padding: 2px 8px;
+    border-radius: 20px; letter-spacing: 0;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 16px; margin-bottom: 44px;
+  }
+
+  /* ── PRODUCT CARD ── */
+  .card {
+    background: var(--card); border: 1.5px solid var(--border);
+    border-radius: 10px; overflow: hidden;
+    transition: box-shadow 0.18s, transform 0.18s;
+    display: flex; flex-direction: column;
+  }
+  .card:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.11); transform: translateY(-2px); }
+  .card-icon {
+    height: 80px; display: flex; align-items: center; justify-content: center;
+    font-size: 36px; background: var(--bg); border-bottom: 1px solid var(--border);
+  }
+  .card-body { padding: 14px 16px; flex: 1; display: flex; flex-direction: column; }
+  .card-name { font-weight: 700; font-size: 14px; color: var(--iron); margin-bottom: 4px; }
+  .card-desc { font-size: 12px; color: var(--muted); line-height: 1.5; flex: 1; margin-bottom: 10px; }
+  .card-unit { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px; }
+  .card-price {
+    font-family: 'Bebas Neue', sans-serif; font-size: 30px;
+    color: var(--red); letter-spacing: 1px; line-height: 1;
+  }
+  .card-price .cents { font-size: 16px; vertical-align: super; letter-spacing: 0; }
+  .card-price.consultar { font-size: 18px; color: var(--muted); }
+
+  .card-footer {
+    padding: 10px 16px; border-top: 1px solid var(--border);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .qty-control {
+    display: flex; align-items: center;
+    border: 1.5px solid var(--border); border-radius: 6px; overflow: hidden;
+  }
+  .qty-btn {
+    width: 30px; height: 30px; border: none; background: var(--bg);
+    font-size: 16px; font-weight: 700; cursor: pointer;
+    color: var(--iron); display: flex; align-items: center; justify-content: center;
+  }
+  .qty-btn:hover { background: var(--border); }
+  .qty-num {
+    width: 36px; text-align: center; font-weight: 700; font-size: 14px;
+    border: none; outline: none; background: var(--white);
+    color: var(--iron); font-family: 'Inter', sans-serif;
+  }
+  .add-btn {
+    flex: 1; padding: 8px; background: var(--red); color: var(--white);
+    border: none; border-radius: 6px; font-weight: 700; font-size: 11px;
+    cursor: pointer; letter-spacing: 0.5px; text-transform: uppercase;
+    transition: background 0.15s; font-family: 'Inter', sans-serif;
+  }
+  .add-btn:hover { background: #8B1E1E; }
+  .add-btn.added { background: #2e7d32; }
+
+  /* ── ABOUT SECTION ── */
+  .about-section {
+    background: var(--iron); color: var(--white);
+    padding: 56px 24px;
+  }
+  .about-inner {
+    max-width: 1100px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
+  }
+  @media(max-width:700px){ .about-inner { grid-template-columns: 1fr; gap: 32px; } }
+  .about-label {
+    font-family: 'Bebas Neue', sans-serif; font-size: 13px;
+    letter-spacing: 3px; color: var(--amber); margin-bottom: 10px;
+  }
+  .about-title {
+    font-family: 'Bebas Neue', sans-serif; font-size: clamp(30px, 5vw, 48px);
+    letter-spacing: 2px; line-height: 1.05; color: var(--white); margin-bottom: 18px;
+  }
+  .about-title em { color: var(--amber); font-style: normal; }
+  .about-body {
+    font-size: 14px; color: rgba(255,255,255,0.68); line-height: 1.75; margin-bottom: 24px;
+  }
+  .about-pillars {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+  }
+  .pillar {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+    border-left: 3px solid var(--amber);
+    border-radius: 6px; padding: 14px 16px;
+  }
+  .pillar h4 {
+    font-size: 12px; font-weight: 700; color: var(--white);
+    text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px;
+  }
+  .pillar p { font-size: 12px; color: rgba(255,255,255,0.55); line-height: 1.5; }
+
+  .about-visual {
+    background: rgba(231,169,106,0.08); border: 1px solid rgba(231,169,106,0.2);
+    border-radius: 10px; padding: 36px 28px; text-align: center;
+  }
+  .about-big-name {
+    font-family: 'Bebas Neue', sans-serif; letter-spacing: 4px; line-height: 1;
+  }
+  .about-big-name .top { font-size: 16px; color: var(--amber); display: block; }
+  .about-big-name .main { font-size: clamp(52px, 8vw, 72px); color: var(--white); display: block; }
+  .about-divider { width: 60px; height: 3px; background: var(--amber); margin: 18px auto; border-radius: 2px; }
+  .about-tagline {
+    font-size: 12px; color: rgba(255,255,255,0.5); letter-spacing: 1.5px;
+    text-transform: uppercase; line-height: 1.6;
+  }
+
+  /* ── SERVICES SECTION ── */
+  .services-section { background: var(--bg); padding: 56px 24px; }
+  .services-inner { max-width: 1100px; margin: 0 auto; }
+  .section-heading {
+    font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 40px);
+    letter-spacing: 2px; color: var(--red); margin-bottom: 6px;
+  }
+  .section-sub-text {
+    font-size: 13px; color: var(--muted); margin-bottom: 32px; max-width: 500px;
+  }
+  .services-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px;
+  }
+  .svc-card {
+    background: var(--white); border: 1.5px solid var(--border);
+    border-radius: 10px; padding: 22px 18px;
+    transition: box-shadow 0.18s, transform 0.18s;
+    border-top: 3px solid transparent;
+  }
+  .svc-card:hover { box-shadow: 0 6px 20px rgba(0,0,0,0.1); transform: translateY(-2px); border-top-color: var(--amber); }
+  .svc-icon { font-size: 28px; margin-bottom: 12px; }
+  .svc-name { font-weight: 700; font-size: 13px; color: var(--iron); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.3px; }
+  .svc-desc { font-size: 12px; color: var(--muted); line-height: 1.55; }
+
+  /* ── LOCATION SECTION ── */
+  .location-section { background: var(--white); padding: 56px 24px; }
+  .location-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  @media(max-width:700px){ .location-inner { grid-template-columns: 1fr; } }
+  .loc-label { font-family: 'Bebas Neue', sans-serif; font-size: 13px; letter-spacing: 3px; color: var(--amber); margin-bottom: 8px; }
+  .loc-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 40px); letter-spacing: 2px; color: var(--red); margin-bottom: 24px; line-height: 1; }
+  .loc-row { display: flex; gap: 14px; margin-bottom: 18px; align-items: flex-start; }
+  .loc-icon { font-size: 18px; margin-top: 1px; flex-shrink: 0; }
+  .loc-row strong { display: block; font-size: 12px; font-weight: 700; color: var(--iron); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+  .loc-row p, .loc-row a { font-size: 13px; color: var(--muted); line-height: 1.5; text-decoration: none; }
+  .loc-row a:hover { color: var(--red); }
+  .btn-directions {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--red); color: white; padding: 11px 22px;
+    border-radius: 6px; font-size: 12px; font-weight: 700;
+    text-decoration: none; text-transform: uppercase; letter-spacing: 0.5px;
+    margin-top: 8px; transition: background 0.15s;
+  }
+  .btn-directions:hover { background: var(--red-dk); }
+  .map-frame {
+    border-radius: 10px; overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    border: 1.5px solid var(--border); width: 100%; height: 320px;
+  }
+
+  /* ── TESTIMONIALS ── */
+  .testi-section { background: var(--bg); padding: 56px 24px; }
+  .testi-inner { max-width: 1100px; margin: 0 auto; }
+  .testi-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  .testi-card {
+    background: var(--white); border: 1.5px solid var(--border); border-radius: 10px; padding: 22px;
+    position: relative;
+  }
+  .testi-card::before {
+    content: '"'; font-family: Georgia, serif; font-size: 64px; line-height: 1;
+    color: rgba(169,44,44,0.08); position: absolute; top: 10px; left: 16px;
+  }
+  .testi-stars { color: var(--amber); font-size: 13px; letter-spacing: 2px; margin-bottom: 10px; }
+  .testi-text { font-size: 13px; color: #555; line-height: 1.6; margin-bottom: 16px; padding-top: 4px; }
+  .testi-author { display: flex; align-items: center; gap: 10px; }
+  .testi-avatar {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--red); color: white;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 12px; flex-shrink: 0;
+  }
+  .testi-name { font-weight: 700; font-size: 12px; color: var(--iron); }
+  .testi-role { font-size: 11px; color: var(--muted); }
+
+  /* ── ARCH SECTION ── */
+  .arch-section {
+    background: var(--iron); color: var(--white);
+    padding: 52px 24px; text-align: center;
+    border-top: 3px solid var(--amber);
+  }
+  .arch-inner { max-width: 700px; margin: 0 auto; }
+  .arch-label { font-family: 'Bebas Neue', sans-serif; font-size: 13px; letter-spacing: 3px; color: var(--amber); margin-bottom: 10px; }
+  .arch-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 5vw, 44px); letter-spacing: 2px; color: var(--white); margin-bottom: 14px; line-height: 1.1; }
+  .arch-body { font-size: 14px; color: rgba(255,255,255,0.65); line-height: 1.7; margin-bottom: 28px; }
+  .arch-contacts { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 24px; }
+  .arch-contact {
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 6px; padding: 12px 20px; color: white;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+    display: flex; align-items: center; gap: 8px; transition: background 0.15s;
+  }
+  .arch-contact:hover { background: rgba(255,255,255,0.13); }
+  .btn-arch {
+    background: var(--amber); color: var(--iron); padding: 12px 28px;
+    border-radius: 6px; font-size: 13px; font-weight: 800;
+    text-decoration: none; display: inline-block; text-transform: uppercase;
+    letter-spacing: 0.5px; transition: background 0.15s;
+    font-family: 'Inter', sans-serif;
+  }
+  .btn-arch:hover { background: #d08a40; }
+
+  /* ── CONTACT SECTION ── */
+  .contact-section { background: var(--bg); padding: 56px 24px; }
+  .contact-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  @media(max-width:700px){ .contact-inner { grid-template-columns: 1fr; } }
+  .contact-label { font-family: 'Bebas Neue', sans-serif; font-size: 13px; letter-spacing: 3px; color: var(--amber); margin-bottom: 8px; }
+  .contact-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 38px); letter-spacing: 2px; color: var(--red); margin-bottom: 24px; line-height: 1; }
+
+  .contact-link-row {
+    display: flex; align-items: center; gap: 14px;
+    background: var(--white); border: 1.5px solid var(--border);
+    border-radius: 8px; padding: 14px 16px; margin-bottom: 10px;
+    text-decoration: none; color: var(--iron); transition: transform 0.15s, border-color 0.15s;
+  }
+  .contact-link-row:hover { transform: translateX(4px); border-color: var(--amber); }
+  .clink-icon { font-size: 20px; width: 36px; text-align: center; flex-shrink: 0; }
+  .clink-main { font-size: 13px; font-weight: 700; color: var(--iron); }
+  .clink-sub { font-size: 11px; color: var(--muted); margin-top: 1px; }
+
+  .contact-form {
+    background: var(--white); border: 1.5px solid var(--border);
+    border-radius: 10px; padding: 28px; box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  }
+  .form-title {
+    font-family: 'Bebas Neue', sans-serif; font-size: 22px;
+    letter-spacing: 2px; color: var(--red); margin-bottom: 20px;
+  }
+  .fg { margin-bottom: 14px; }
+  .fg label { display: block; font-size: 11px; font-weight: 700; color: var(--iron); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+  .fg input, .fg textarea {
+    width: 100%; padding: 10px 13px; border: 1.5px solid var(--border);
+    border-radius: 6px; font-size: 13px; font-family: 'Inter', sans-serif;
+    color: var(--iron); background: var(--bg); transition: border-color 0.15s;
+  }
+  .fg input:focus, .fg textarea:focus {
+    outline: none; border-color: var(--red);
+    background: var(--white); box-shadow: 0 0 0 3px rgba(169,44,44,0.08);
+  }
+  .fg textarea { resize: vertical; min-height: 110px; }
+  .btn-send {
+    width: 100%; padding: 12px; background: var(--red); color: white;
+    border: none; border-radius: 6px; font-size: 13px; font-weight: 700;
+    cursor: pointer; text-transform: uppercase; letter-spacing: 0.5px;
+    font-family: 'Inter', sans-serif; transition: background 0.15s;
+  }
+  .btn-send:hover { background: var(--red-dk); }
+  #form-ok {
+    display: none; margin-top: 12px; padding: 12px; background: rgba(46,125,50,0.1);
+    border-radius: 6px; font-size: 12px; font-weight: 600; color: #2e7d32; text-align: center;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #1A1A1A; color: white; padding: 40px 24px 24px;
+    border-top: 3px solid var(--amber);
+  }
+  .footer-inner { max-width: 1100px; margin: 0 auto; }
+  .footer-top {
+    display: grid; grid-template-columns: 2fr 1fr 1fr;
+    gap: 32px; padding-bottom: 28px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    margin-bottom: 20px;
+  }
+  @media(max-width:700px){ .footer-top { grid-template-columns: 1fr; gap: 24px; } }
+  .footer-brand-name {
+    font-family: 'Bebas Neue', sans-serif; font-size: 28px;
+    letter-spacing: 3px; color: var(--white); margin-bottom: 4px;
+  }
+  .footer-brand-name span { color: var(--amber); }
+  .footer-brand-sub { font-size: 10px; color: rgba(255,255,255,0.4); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
+  .footer-brand-desc { font-size: 12px; color: rgba(255,255,255,0.5); line-height: 1.65; max-width: 260px; }
+  .footer-col-title {
+    font-family: 'Bebas Neue', sans-serif; font-size: 15px;
+    letter-spacing: 2px; color: var(--amber); margin-bottom: 14px;
+  }
+  .footer-col a { display: block; font-size: 12px; color: rgba(255,255,255,0.55); text-decoration: none; margin-bottom: 8px; transition: color 0.15s; }
+  .footer-col a:hover { color: var(--amber); }
+  .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  .footer-bottom p { font-size: 11px; color: rgba(255,255,255,0.3); }
+
+  /* ── COST BAR ── */
+  .cost-bar {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    background: var(--red); color: var(--white);
+    padding: 14px 24px; z-index: 200;
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.3);
+    transform: translateY(100%); transition: transform 0.3s;
+  }
+  .cost-bar.visible { transform: translateY(0); }
+  .cost-bar-left { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .cost-items-label { font-size: 11px; color: rgba(255,255,255,0.65); text-transform: uppercase; letter-spacing: 1px; }
+  .cost-total { font-family: 'Bebas Neue', sans-serif; font-size: 32px; color: var(--amber); letter-spacing: 1px; }
+  .cost-breakdown-toggle { font-size: 12px; color: rgba(255,255,255,0.7); cursor: pointer; text-decoration: underline; }
+  .cost-actions { display: flex; gap: 10px; align-items: center; }
+  .btn-clear {
+    padding: 8px 16px; background: transparent;
+    border: 1.5px solid rgba(255,255,255,0.35); color: rgba(255,255,255,0.8);
+    border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer;
+    font-family: 'Inter', sans-serif; transition: border-color 0.15s;
+  }
+  .btn-clear:hover { border-color: rgba(255,255,255,0.8); }
+  .btn-send-wa {
+    padding: 8px 18px; background: var(--green); border: none; color: var(--white);
+    border-radius: 6px; font-size: 12px; font-weight: 700; cursor: pointer;
+    font-family: 'Inter', sans-serif; letter-spacing: 0.5px; text-transform: uppercase;
+    transition: background 0.15s;
+  }
+  .btn-send-wa:hover { background: #1ebe5d; }
+
+  /* ── BREAKDOWN DRAWER ── */
+  .breakdown {
+    position: fixed; bottom: 70px; left: 0; right: 0;
+    background: var(--white); border-top: 2px solid var(--amber);
+    z-index: 199; max-height: 340px; overflow-y: auto;
+    box-shadow: 0 -8px 32px rgba(0,0,0,0.15);
+    transform: translateY(100%); transition: transform 0.3s; display: none;
+  }
+  .breakdown.open { transform: translateY(0); display: block; }
+  .breakdown-inner { max-width: 700px; margin: 0 auto; padding: 16px 24px; }
+  .breakdown h3 { font-family: 'Bebas Neue', sans-serif; font-size: 18px; letter-spacing: 1.5px; color: var(--red); margin-bottom: 12px; }
+  .breakdown-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 13px; gap: 12px;
+  }
+  .breakdown-row:last-child { border-bottom: none; }
+  .breakdown-name { font-weight: 600; flex: 1; }
+  .breakdown-detail { color: var(--muted); font-size: 12px; }
+  .breakdown-subtotal { font-weight: 700; color: var(--red); white-space: nowrap; }
+  .rm-btn { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 16px; padding: 0 4px; line-height: 1; }
+  .rm-btn:hover { color: var(--red); }
+
+  /* ── FLOATING WHATSAPP ── */
+  .wa-float {
+    position: fixed; bottom: 28px; right: 28px; z-index: 9999;
+    background: var(--green); color: white; width: 58px; height: 58px;
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    text-decoration: none; box-shadow: 0 6px 24px rgba(37,211,102,0.45);
+    transition: transform 0.2s; animation: wa-pulse 2.5s infinite;
+  }
+  .wa-float:hover { transform: scale(1.1); }
+  @keyframes wa-pulse {
+    0%,100% { box-shadow: 0 6px 24px rgba(37,211,102,0.45),0 0 0 0 rgba(37,211,102,0.4); }
+    60% { box-shadow: 0 6px 24px rgba(37,211,102,0.45),0 0 0 14px rgba(37,211,102,0); }
+  }
+
+  /* ── EMPTY STATE ── */
+  .empty-state { text-align: center; padding: 60px 20px; color: var(--muted); }
+  .empty-state .icon { font-size: 48px; margin-bottom: 16px; }
+  .empty-state p { font-size: 15px; }
+
+  /* ── PRINT ── */
+  @media print {
+    .tabs-wrap, .search-bar, .cost-bar, .breakdown, .add-btn, .qty-control, .card-footer,
+    .wa-float, header nav, .hero-actions { display: none !important; }
+    header { position: static; }
+    body { background: white; padding-bottom: 0; }
+    .card { break-inside: avoid; }
+  }
+
+  /* ── SCROLL ANIMATION ── */
+  .fade-up { opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
+  .fade-up.in { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header>
+  <a class="logo-mark" href="#inicio">
+    <!-- Logo SVG AMAYA -->
+    <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Hexagon background -->
+      <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" fill="rgba(255,255,255,0.12)" stroke="rgba(231,169,106,0.6)" stroke-width="1.2"/>
+      <!-- A letter stylized as beam/rebar -->
+      <path d="M14 33 L22 11 L30 33" stroke="#E7A96A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M17.5 25 H26.5" stroke="#E7A96A" stroke-width="2.8" stroke-linecap="round"/>
+      <!-- Small bolt/dot accent -->
+      <circle cx="22" cy="11" r="2" fill="#E7A96A"/>
+    </svg>
+    <div class="logo-text">
+      <div class="logo-name">FERRETERÍA <span>AMAYA</span></div>
+      <div class="logo-sub">Bluefields, Nicaragua</div>
+    </div>
+  </a>
+  <div class="header-right">
+    <span class="header-tagline">Catálogo &amp; Lista de Precios</span>
+    <a href="https://wa.me/50577582408?text=Hola%2C%20me%20interesa%20conocer%20sus%20productos" class="nav-wa" target="_blank">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.555 4.124 1.527 5.855L0 24l6.29-1.506A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.806 9.806 0 01-5.028-1.378l-.36-.214-3.733.894.928-3.638-.235-.374A9.769 9.769 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</header>
+
+<!-- ── HERO ── -->
+<div class="hero" id="inicio">
+  <h1>Todo el Material.<br><em>El Mejor Precio.</em></h1>
+  <p>Explora nuestro catálogo completo, selecciona los productos que necesitas y solicita tu cotización directamente por WhatsApp.</p>
+  <div class="hero-actions">
+    <a href="https://wa.me/50577582408?text=Hola%2C%20me%20interesa%20una%20cotizaci%C3%B3n" class="hero-btn hero-btn-wa" target="_blank">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.555 4.124 1.527 5.855L0 24l6.29-1.506A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.806 9.806 0 01-5.028-1.378l-.36-.214-3.733.894.928-3.638-.235-.374A9.769 9.769 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/></svg>
+      Solicitar Cotización
+    </a>
+    <a href="#nosotros" class="hero-btn hero-btn-outline">Quiénes Somos</a>
+  </div>
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Buscar — cemento, tubo PVC, taladro…"/>
+    <button onclick="applySearch()">Buscar</button>
+  </div>
+</div>
+
+<!-- ── STATS STRIP ── -->
+<div class="stats-strip">
+  <div class="stat-pill"><div class="stat-num">+200</div><div class="stat-lbl">Productos</div></div>
+  <div class="stat-pill"><div class="stat-num">6</div><div class="stat-lbl">Categorías</div></div>
+  <div class="stat-pill"><div class="stat-num">10+</div><div class="stat-lbl">Años de servicio</div></div>
+  <div class="stat-pill"><div class="stat-num">★ 5.0</div><div class="stat-lbl">Calificación</div></div>
+</div>
+
+<!-- ── TABS ── -->
+<div class="tabs-wrap">
+  <div class="tabs" id="tabs"></div>
+</div>
+
+<!-- ── CATALOG MAIN ── -->
+<main id="main"></main>
+
+<!-- ── SOBRE NOSOTROS ── -->
+<div class="about-section" id="nosotros">
+  <div class="about-inner">
+    <div class="fade-up">
+      <div class="about-label">Quiénes Somos</div>
+      <h2 class="about-title">Construido Sobre<br><em>Confianza y Trabajo</em></h2>
+      <p class="about-body">
+        Ferretería AMAYA nació en Bluefields con un propósito claro: poner a disposición de la comunidad los mejores materiales de construcción, al precio justo y con el respaldo de personas que conocen el oficio. Más de una década atendiendo a constructores, maestros de obra y propietarios que buscan calidad sin complicaciones.
+      </p>
+      <p class="about-body" style="margin-top:-10px;">
+        Sabemos que cada proyecto es diferente. Por eso ofrecemos asesoría directa, cotizaciones rápidas y una variedad de productos pensada para cubrir desde una reparación menor hasta una obra completa.
+      </p>
+      <div class="about-pillars">
+        <div class="pillar"><h4>Calidad garantizada</h4><p>Marcas reconocidas y productos verificados para cada tipo de proyecto.</p></div>
+        <div class="pillar"><h4>Precios justos</h4><p>Los mejores precios de Bluefields, sin sacrificar la calidad del material.</p></div>
+        <div class="pillar"><h4>Asesoría directa</h4><p>Te orientamos antes, durante y después de cada compra, con honestidad.</p></div>
+        <div class="pillar"><h4>Variedad completa</h4><p>Construcción, electricidad, fontanería, pinturas y mucho más en un solo lugar.</p></div>
+      </div>
+    </div>
+    <div class="about-visual fade-up">
+      <!-- Logo grande decorativo -->
+      <div style="margin-bottom: 20px; display:flex; justify-content:center;">
+        <svg width="90" height="90" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" fill="rgba(231,169,106,0.1)" stroke="rgba(231,169,106,0.5)" stroke-width="1.2"/>
+          <path d="M14 33 L22 11 L30 33" stroke="#E7A96A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M17.5 25 H26.5" stroke="#E7A96A" stroke-width="2.8" stroke-linecap="round"/>
+          <circle cx="22" cy="11" r="2" fill="#E7A96A"/>
+        </svg>
+      </div>
+      <div class="about-big-name">
+        <span class="top">FERRETERÍA</span>
+        <span class="main">AMAYA</span>
+      </div>
+      <div class="about-divider"></div>
+      <p class="about-tagline">Barrio Loma Fresca · Del Campo de Béisbol<br>3c al Este · ½c al Norte<br>Bluefields, Nicaragua</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── SERVICIOS ── -->
+<div class="services-section" id="servicios">
+  <div class="services-inner">
+    <div class="fade-up">
+      <div class="section-heading">Nuestros Servicios</div>
+      <p class="section-sub-text">Todo lo que necesitas para tu obra, en un solo lugar.</p>
+    </div>
+    <div class="services-grid fade-up">
+      <div class="svc-card"><div class="svc-icon">🧱</div><div class="svc-name">Materiales de Construcción</div><p class="svc-desc">Cemento, bloques, varillas, arena y grava para cualquier tipo de obra.</p></div>
+      <div class="svc-card"><div class="svc-icon">🔨</div><div class="svc-name">Herramientas</div><p class="svc-desc">Desde martillos y sierras hasta taladros y equipos de medición.</p></div>
+      <div class="svc-card"><div class="svc-icon">⚡</div><div class="svc-name">Material Eléctrico</div><p class="svc-desc">Cables, tomacorrientes, interruptores, breakers y bombillos LED.</p></div>
+      <div class="svc-card"><div class="svc-icon">🚿</div><div class="svc-name">Fontanería</div><p class="svc-desc">Tuberías PVC, llaves, accesorios y pegamentos para agua fría y drenaje.</p></div>
+      <div class="svc-card"><div class="svc-icon">🎨</div><div class="svc-name">Pinturas y Acabados</div><p class="svc-desc">Pinturas Corona, galones, cubetas, brochas y rodillos profesionales.</p></div>
+      <div class="svc-card"><div class="svc-icon">📋</div><div class="svc-name">Cotizaciones Rápidas</div><p class="svc-desc">Selecciona tus productos aquí y envíanos tu lista por WhatsApp al instante.</p></div>
+      <div class="svc-card"><div class="svc-icon">💬</div><div class="svc-name">Asesoría Personalizada</div><p class="svc-desc">Te ayudamos a calcular cantidades y elegir el material correcto para tu proyecto.</p></div>
+      <div class="svc-card"><div class="svc-icon">🔩</div><div class="svc-name">Ferretería General</div><p class="svc-desc">Tornillos, clavos, candados, bisagras, cerraduras, escaleras, machetes y más.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── UBICACIÓN ── -->
+<div class="location-section" id="ubicacion">
+  <div class="location-inner">
+    <div class="fade-up">
+      <div class="loc-label">Dónde Estamos</div>
+      <div class="loc-title">Visítanos en<br>Bluefields</div>
+      <div class="loc-row">
+        <div class="loc-icon">📍</div>
+        <div>
+          <strong>Dirección</strong>
+          <p>Barrio Loma Fresca, del Campo de Béisbol 3 cuadras al Este y media cuadra al Norte, Bluefields, Nicaragua.</p>
+        </div>
+      </div>
+      <div class="loc-row">
+        <div class="loc-icon">📱</div>
+        <div>
+          <strong>WhatsApp</strong>
+          <a href="https://wa.me/50577582408">+505 7758 2408</a>
+        </div>
+      </div>
+      <div class="loc-row">
+        <div class="loc-icon">📧</div>
+        <div>
+          <strong>Correo electrónico</strong>
+          <a href="mailto:amayaferreteria.nic@gmail.com">amayaferreteria.nic@gmail.com</a>
+        </div>
+      </div>
+      <div class="loc-row">
+        <div class="loc-icon">📘</div>
+        <div>
+          <strong>Facebook</strong>
+          <a href="https://facebook.com/FerreteriAmaya" target="_blank">Ferretería Amaya</a>
+        </div>
+      </div>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=Bluefields+Barrio+Loma+Fresca+Nicaragua" target="_blank" class="btn-directions">
+        📍 Cómo llegar
+      </a>
+    </div>
+    <div class="fade-up">
+      <iframe class="map-frame"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31380.01939887893!2d-83.77695!3d11.9930!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f74d9220e3c55e3%3A0x3a6f22bfe01a9a38!2sBluefields%2C%20Nicaragua!5e0!3m2!1ses!2sni!4v1700000000000!5m2!1ses!2sni"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Ubicación Ferretería AMAYA en Bluefields, Nicaragua">
+      </iframe>
+    </div>
+  </div>
+</div>
+
+<!-- ── TESTIMONIOS ── -->
+<div class="testi-section" id="testimonios">
+  <div class="testi-inner">
+    <div class="fade-up">
+      <div class="section-heading">Lo Que Dicen Nuestros Clientes</div>
+      <p class="section-sub-text">La confianza de la comunidad de Bluefields nos respalda.</p>
+    </div>
+    <div class="testi-grid fade-up">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Excelente atención y muy buenos precios. Siempre encuentro todo lo que necesito para mis proyectos. La mejor ferretería en Bluefields."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">JM</div>
+          <div><div class="testi-name">José Martínez</div><div class="testi-role">Constructor, Bluefields</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Encontré todo lo que necesitaba para mi construcción en un solo lugar. El personal me asesoró muy bien y los precios son muy accesibles."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">ML</div>
+          <div><div class="testi-name">María López</div><div class="testi-role">Propietaria de vivienda</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Recomendado por su servicio y calidad. Me mandaron la cotización rápido por WhatsApp y conseguí todos los materiales sin ningún problema."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">CR</div>
+          <div><div class="testi-name">Carlos Ruiz</div><div class="testi-role">Maestro de obra</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── ARQUITECTURA / ASESORÍA PRO ── -->
+<div class="arch-section" id="arquitectura">
+  <div class="arch-inner fade-up">
+    <div class="arch-label">Servicio Profesional</div>
+    <h2 class="arch-title">¿Necesitas Ayuda Para Diseñar Tu Proyecto?</h2>
+    <p class="arch-body">Además de los materiales, podemos ayudarte a desarrollar diseños arquitectónicos, planos, presupuestos y asesoría profesional para tu vivienda, negocio o proyecto constructivo.</p>
+    <div class="arch-contacts">
+      <a href="https://wa.me/50577582408" class="arch-contact" target="_blank">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.555 4.124 1.527 5.855L0 24l6.29-1.506A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.806 9.806 0 01-5.028-1.378l-.36-.214-3.733.894.928-3.638-.235-.374A9.769 9.769 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/></svg>
+        7758 2408
+      </a>
+      <a href="mailto:jwcompany0207@gmail.com" class="arch-contact">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+        jwcompany0207@gmail.com
+      </a>
+    </div>
+    <a href="https://wa.me/50577582408?text=Hola%2C%20me%20interesa%20asesor%C3%ADa%20para%20un%20proyecto%20de%20construcci%C3%B3n" class="btn-arch" target="_blank">Solicitar Asesoría</a>
+  </div>
+</div>
+
+<!-- ── CONTACTO ── -->
+<div class="contact-section" id="contacto">
+  <div class="contact-inner">
+    <div class="fade-up">
+      <div class="contact-label">Contáctenos</div>
+      <div class="contact-title">Hablemos de<br>Tu Proyecto</div>
+      <a href="https://wa.me/50577582408" class="contact-link-row" target="_blank">
+        <div class="clink-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.555 4.124 1.527 5.855L0 24l6.29-1.506A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.806 9.806 0 01-5.028-1.378l-.36-.214-3.733.894.928-3.638-.235-.374A9.769 9.769 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/></svg>
+        </div>
+        <div><div class="clink-main">WhatsApp</div><div class="clink-sub">+505 7758 2408</div></div>
+      </a>
+      <a href="https://facebook.com/FerreteriAmaya" class="contact-link-row" target="_blank">
+        <div class="clink-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </div>
+        <div><div class="clink-main">Facebook</div><div class="clink-sub">Ferretería Amaya</div></div>
+      </a>
+      <a href="mailto:amayaferreteria.nic@gmail.com" class="contact-link-row">
+        <div class="clink-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A92C2C" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+        </div>
+        <div><div class="clink-main">Correo electrónico</div><div class="clink-sub">amayaferreteria.nic@gmail.com</div></div>
+      </a>
+    </div>
+    <div class="contact-form fade-up">
+      <div class="form-title">Envía Tu Consulta</div>
+      <div class="fg"><label for="fname">Nombre</label><input type="text" id="fname" placeholder="Tu nombre completo"/></div>
+      <div class="fg"><label for="fphone">Teléfono</label><input type="tel" id="fphone" placeholder="+505 XXXX XXXX"/></div>
+      <div class="fg"><label for="femail">Correo</label><input type="email" id="femail" placeholder="tu@correo.com"/></div>
+      <div class="fg"><label for="fmsg">Mensaje</label><textarea id="fmsg" placeholder="Cuéntanos sobre tu proyecto o lo que necesitas…"></textarea></div>
+      <button class="btn-send" onclick="sendForm()">Enviar Consulta por WhatsApp</button>
+      <div id="form-ok">✅ ¡Listo! Abriendo WhatsApp con tu mensaje.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-name">FERRETERÍA <span>AMAYA</span></div>
+        <div class="footer-brand-sub">Bluefields, Nicaragua</div>
+        <p class="footer-brand-desc">Tu punto de abastecimiento en construcción, herramientas, electricidad, fontanería y pinturas. Sirviendo a Bluefields con calidad y precios justos.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Navegación</div>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Quiénes Somos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Contáctanos</div>
+        <a href="https://wa.me/50577582408" target="_blank">📱 WhatsApp</a>
+        <a href="https://facebook.com/FerreteriAmaya" target="_blank">📘 Ferretería Amaya</a>
+        <a href="mailto:amayaferreteria.nic@gmail.com">📧 amayaferreteria.nic@gmail.com</a>
+        <a href="#ubicacion">📍 Barrio Loma Fresca, Bluefields</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Ferretería AMAYA. Todos los derechos reservados.</p>
+      <p>Bluefields, Nicaragua</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ── BREAKDOWN DRAWER ── -->
+<div class="breakdown" id="breakdown">
+  <div class="breakdown-inner">
+    <h3>Tu Lista de Materiales</h3>
+    <div id="breakdownList"></div>
+  </div>
+</div>
+
+<!-- ── COST BAR ── -->
+<div class="cost-bar" id="costBar">
+  <div class="cost-bar-left">
+    <div>
+      <div class="cost-items-label" id="itemsLabel">0 productos seleccionados</div>
+      <div class="cost-total" id="totalDisplay">C$ 0</div>
+    </div>
+    <span class="cost-breakdown-toggle" onclick="toggleBreakdown()">Ver resumen ▾</span>
+  </div>
+  <div class="cost-actions">
+    <button class="btn-clear" onclick="clearAll()">Limpiar</button>
+    <button class="btn-send-wa" onclick="sendToWhatsApp()">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="white" style="vertical-align:-2px;margin-right:4px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.555 4.124 1.527 5.855L0 24l6.29-1.506A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.806 9.806 0 01-5.028-1.378l-.36-.214-3.733.894.928-3.638-.235-.374A9.769 9.769 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/></svg>
+      Pedir Cotización
+    </button>
+  </div>
+</div>
+
+<!-- ── FLOATING WHATSAPP ── -->
+<a href="https://wa.me/50577582408?text=Hola%2C%20me%20interesa%20conocer%20sus%20productos%20y%20precios" class="wa-float" target="_blank" aria-label="Contactar por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.555 4.124 1.527 5.855L0 24l6.29-1.506A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.806 9.806 0 01-5.028-1.378l-.36-.214-3.733.894.928-3.638-.235-.374A9.769 9.769 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/></svg>
+</a>
+
+<script>
+// ── DATA ──────────────────────────────────────────────────────────────────────
+const catalog = [
+  // Construcción
+  { id:1,  cat:"Construcción", name:"Cemento Holcim (saco)", desc:"Cemento tipo general para fundaciones, columnas y repello.", price:540, unit:"por saco", icon:"🪨" },
+  { id:2,  cat:"Construcción", name:"Cemento Cemex (saco)", desc:"Cemento de alta calidad para toda clase de mezcla.", price:530, unit:"por saco", icon:"🪨" },
+  { id:3,  cat:"Construcción", name:"Bloque de concreto", desc:"Bloque estándar para paredes de carga y división.", price:28, unit:"por unidad", icon:"🧱" },
+  { id:4,  cat:"Construcción", name:"Arena (saco)", desc:"Arena lavada para mezcla de concreto y repello.", price:90, unit:"por saco", icon:"🏖️" },
+  { id:5,  cat:"Construcción", name:"Grava (saco)", desc:"Agregado grueso para mezcla de concreto y drenaje.", price:100, unit:"por saco", icon:"⚫" },
+  { id:6,  cat:"Construcción", name:"Varilla 3/8\"", desc:"Varilla de acero corrugado para losas y columnas.", price:340, unit:"por varilla", icon:"🔩" },
+  { id:7,  cat:"Construcción", name:"Varilla 1/2\"", desc:"Varilla reforzada para vigas y fundaciones.", price:560, unit:"por varilla", icon:"🔩" },
+  { id:8,  cat:"Construcción", name:"Alambre de amarre", desc:"Alambre galvanizado para unión de varillas.", price:65, unit:"por rollo", icon:"🔗" },
+
+  // Herramientas
+  { id:9,  cat:"Herramientas", name:"Martillo Stanley", desc:"Martillo de carpintero de alta resistencia.", price:250, unit:"por unidad", icon:"🔨" },
+  { id:10, cat:"Herramientas", name:"Serrucho", desc:"Serrucho de 20\" para corte de madera y PVC.", price:350, unit:"por unidad", icon:"🪚" },
+  { id:11, cat:"Herramientas", name:"Cinta métrica 5m", desc:"Cinta de acero con bloqueo automático.", price:180, unit:"por unidad", icon:"📏" },
+  { id:12, cat:"Herramientas", name:"Llave ajustable", desc:"Llave inglesa para tuberías y tornillos.", price:320, unit:"por unidad", icon:"🔧" },
+  { id:13, cat:"Herramientas", name:"Juego de destornilladores", desc:"Set de 6 piezas plano y estrella de distintos tamaños.", price:450, unit:"por juego", icon:"🪛" },
+  { id:14, cat:"Herramientas", name:"Taladro eléctrico", desc:"Taladro de percusión 650W con mango ergonómico.", price:2800, unit:"por unidad", icon:"🔌" },
+
+  // Electricidad
+  { id:15, cat:"Electricidad", name:"Cable THHN #12 AWG", desc:"Cable de cobre sólido para circuitos de 20A.", price:35, unit:"por metro", icon:"⚡" },
+  { id:16, cat:"Electricidad", name:"Tomacorriente", desc:"Tomacorriente doble 15A para instalación doméstica.", price:120, unit:"por unidad", icon:"🔌" },
+  { id:17, cat:"Electricidad", name:"Interruptor", desc:"Interruptor sencillo 15A color blanco.", price:100, unit:"por unidad", icon:"💡" },
+  { id:18, cat:"Electricidad", name:"Bombillo LED", desc:"Bombillo LED 12W equivalente a 100W incandescente.", price:140, unit:"por unidad", icon:"💡" },
+  { id:19, cat:"Electricidad", name:"Breaker (pastilla)", desc:"Interruptor termomagnético de 20A o 30A.", price:350, unit:"por unidad", icon:"⚙️" },
+
+  // Fontanería
+  { id:20, cat:"Fontanería", name:"Tubo PVC 1/2\"", desc:"Tubo de PVC Schedule 40 para agua potable.", price:180, unit:"por tubo", icon:"🚿" },
+  { id:21, cat:"Fontanería", name:"Tubo PVC 3/4\"", desc:"Tubería de mayor diámetro para líneas principales.", price:260, unit:"por tubo", icon:"🚿" },
+  { id:22, cat:"Fontanería", name:"Llave de chorro", desc:"Llave de paso para jardín y lavandería.", price:320, unit:"por unidad", icon:"🚰" },
+  { id:23, cat:"Fontanería", name:"Pegamento PVC", desc:"Cemento solvente para unión de tubería PVC.", price:220, unit:"por frasco", icon:"🧴" },
+
+  // Pinturas
+  { id:24, cat:"Pinturas", name:"Cubeta de pintura Corona", desc:"Pintura de látex interior/exterior 5 galones.", price:2200, unit:"por cubeta", icon:"🪣" },
+  { id:25, cat:"Pinturas", name:"Galón de pintura", desc:"Pintura acrílica para interiores o exteriores.", price:650, unit:"por galón", icon:"🎨" },
+  { id:26, cat:"Pinturas", name:"Brocha 2\"", desc:"Brocha de cerdas naturales para acabados finos.", price:90, unit:"por unidad", icon:"🖌️" },
+  { id:27, cat:"Pinturas", name:"Rodillo profesional", desc:"Rodillo con cubierta de felpa para superficies planas.", price:180, unit:"por unidad", icon:"🎨" },
+
+  // General
+  { id:28, cat:"Ferretería General", name:"Tornillos (caja)", desc:"Surtido de tornillos para madera, metal o concreto.", price:0, unit:"consultar precio", icon:"🔩" },
+  { id:29, cat:"Ferretería General", name:"Clavos (lb)", desc:"Clavos para construcción, distintos tamaños.", price:0, unit:"consultar precio", icon:"📌" },
+  { id:30, cat:"Ferretería General", name:"Candados", desc:"Candados de seguridad en distintos tamaños y marcas.", price:0, unit:"consultar precio", icon:"🔒" },
+  { id:31, cat:"Ferretería General", name:"Bisagras y cerraduras", desc:"Para puertas de madera y metálicas, varios modelos.", price:0, unit:"consultar precio", icon:"🔑" },
+  { id:32, cat:"Ferretería General", name:"Escaleras", desc:"Escaleras de aluminio y tijera para uso doméstico y obra.", price:0, unit:"consultar precio", icon:"🪜" },
+  { id:33, cat:"Ferretería General", name:"Carretillas", desc:"Carretilla de construcción de uso rudo, llanta maciza.", price:0, unit:"consultar precio", icon:"🛒" },
+  { id:34, cat:"Ferretería General", name:"Machetes y Palas", desc:"Herramientas de campo para jardinería y trabajo duro.", price:0, unit:"consultar precio", icon:"⚒️" },
+  { id:35, cat:"Ferretería General", name:"Mallas y Cadenas", desc:"Mallas electrosoldadas y cadenas en distintos calibres.", price:0, unit:"consultar precio", icon:"🔗" },
+];
+
+const categories = ["Todos", ...new Set(catalog.map(i => i.cat))];
+let selectedCat = "Todos";
+let searchTerm = "";
+let cart = {};
+let breakdownOpen = false;
+
+// ── TABS ──────────────────────────────────────────────────────────────────────
+function renderTabs() {
+  document.getElementById("tabs").innerHTML = categories.map(c =>
+    `<button class="tab-btn ${c === selectedCat ? 'active' : ''}" onclick="selectCat('${c}')">${c}</button>`
+  ).join("");
+}
+
+function selectCat(cat) {
+  selectedCat = cat; searchTerm = "";
+  document.getElementById("searchInput").value = "";
+  renderTabs(); renderCatalog();
+}
+
+// ── SEARCH ────────────────────────────────────────────────────────────────────
+function applySearch() {
+  searchTerm = document.getElementById("searchInput").value.trim().toLowerCase();
+  selectedCat = "Todos"; renderTabs(); renderCatalog();
+}
+
+// ── RENDER ────────────────────────────────────────────────────────────────────
+function renderCatalog() {
+  const main = document.getElementById("main");
+  let items = catalog;
+  if (searchTerm) items = items.filter(i =>
+    i.name.toLowerCase().includes(searchTerm) ||
+    i.desc.toLowerCase().includes(searchTerm) ||
+    i.cat.toLowerCase().includes(searchTerm)
+  );
+  if (selectedCat !== "Todos") items = items.filter(i => i.cat === selectedCat);
+
+  if (!items.length) {
+    main.innerHTML = `<div class="empty-state"><div class="icon">🔍</div><p>Ningún producto encontrado para "<strong>${searchTerm || selectedCat}</strong>".<br>Intenta con otra palabra o categoría.</p></div>`;
+    return;
+  }
+
+  const groups = {};
+  items.forEach(i => { if (!groups[i.cat]) groups[i.cat] = []; groups[i.cat].push(i); });
+
+  main.innerHTML = Object.entries(groups).map(([cat, its]) => `
+    <div class="section-label">${cat} <span class="count">${its.length} producto${its.length !== 1 ? 's' : ''}</span></div>
+    <div class="grid">${its.map(cardHTML).join("")}</div>
+  `).join("");
+}
+
+function cardHTML(item) {
+  const qty = cart[item.id] || 0;
+  const isConsultar = item.price === 0;
+  const priceHTML = isConsultar
+    ? `<div class="card-price consultar">CONSULTAR</div>`
+    : (() => {
+        const [d, c] = item.price.toFixed(2).split(".");
+        return `<div class="card-price">C$ ${Number(d).toLocaleString()}<span class="cents">.${c}</span></div>`;
+      })();
+
+  return `
+    <div class="card" id="card-${item.id}">
+      <div class="card-icon">${item.icon}</div>
+      <div class="card-body">
+        <div class="card-name">${item.name}</div>
+        <div class="card-desc">${item.desc}</div>
+        <div class="card-unit">${item.unit}</div>
+        ${priceHTML}
+      </div>
+      <div class="card-footer">
+        <div class="qty-control">
+          <button class="qty-btn" onclick="changeQty(${item.id}, -1)">−</button>
+          <input class="qty-num" type="number" min="0" value="${qty}" id="qty-${item.id}" onchange="setQty(${item.id}, this.value)"/>
+          <button class="qty-btn" onclick="changeQty(${item.id}, 1)">+</button>
+        </div>
+        <button class="add-btn ${qty > 0 ? 'added' : ''}" id="addbtn-${item.id}" onclick="addItem(${item.id})">
+          ${qty > 0 ? '✓ Agregado' : 'Agregar'}
+        </button>
+      </div>
+    </div>`;
+}
+
+// ── CART ──────────────────────────────────────────────────────────────────────
+function addItem(id) {
+  if (!cart[id] || cart[id] === 0) cart[id] = 1;
+  refreshCard(id); updateCostBar();
+}
+function changeQty(id, delta) {
+  const next = Math.max(0, (cart[id] || 0) + delta);
+  if (next === 0) delete cart[id]; else cart[id] = next;
+  refreshCard(id); updateCostBar();
+}
+function setQty(id, val) {
+  const n = parseInt(val, 10);
+  if (isNaN(n) || n <= 0) delete cart[id]; else cart[id] = n;
+  refreshCard(id); updateCostBar();
+}
+function refreshCard(id) {
+  const qty = cart[id] || 0;
+  const qtyEl = document.getElementById(`qty-${id}`);
+  const btnEl = document.getElementById(`addbtn-${id}`);
+  if (qtyEl) qtyEl.value = qty;
+  if (btnEl) { btnEl.textContent = qty > 0 ? "✓ Agregado" : "Agregar"; btnEl.className = `add-btn ${qty > 0 ? 'added' : ''}`; }
+}
+function clearAll() { cart = {}; renderCatalog(); updateCostBar(); if (breakdownOpen) toggleBreakdown(); }
+function removeItem(id) { delete cart[id]; refreshCard(id); updateCostBar(); }
+
+// ── COST BAR ──────────────────────────────────────────────────────────────────
+function updateCostBar() {
+  const ids = Object.keys(cart).filter(id => cart[id] > 0);
+  const total = ids.reduce((sum, id) => {
+    const item = catalog.find(i => i.id == id);
+    return sum + (item && item.price ? item.price * cart[id] : 0);
+  }, 0);
+
+  document.getElementById("totalDisplay").textContent = `C$ ${total.toLocaleString()}`;
+  document.getElementById("itemsLabel").textContent = `${ids.length} producto${ids.length !== 1 ? 's' : ''} seleccionado${ids.length !== 1 ? 's' : ''}`;
+
+  const bar = document.getElementById("costBar");
+  if (ids.length > 0) bar.classList.add("visible");
+  else { bar.classList.remove("visible"); if (breakdownOpen) { breakdownOpen = false; document.getElementById("breakdown").classList.remove("open"); } }
+
+  updateBreakdown();
+}
+
+function toggleBreakdown() {
+  breakdownOpen = !breakdownOpen;
+  document.getElementById("breakdown").classList.toggle("open", breakdownOpen);
+  document.querySelector(".cost-breakdown-toggle").textContent = breakdownOpen ? "Ocultar ▴" : "Ver resumen ▾";
+}
+
+function updateBreakdown() {
+  const list = document.getElementById("breakdownList");
+  const ids = Object.keys(cart).filter(id => cart[id] > 0);
+  if (!ids.length) { list.innerHTML = '<p style="color:var(--muted);font-size:13px">No has seleccionado productos aún.</p>'; return; }
+  list.innerHTML = ids.map(id => {
+    const item = catalog.find(i => i.id == id);
+    if (!item) return "";
+    const sub = item.price ? `C$ ${(item.price * cart[id]).toLocaleString()}` : "Consultar";
+    return `
+      <div class="breakdown-row">
+        <div class="breakdown-name">${item.name}</div>
+        <div class="breakdown-detail">${cart[id]} × ${item.price ? 'C$' + item.price.toLocaleString() : 'consultar'}</div>
+        <div class="breakdown-subtotal">${sub}</div>
+        <button class="rm-btn" onclick="removeItem(${item.id})" title="Quitar">✕</button>
+      </div>`;
+  }).join("");
+}
+
+// ── SEND TO WHATSAPP ──────────────────────────────────────────────────────────
+function sendToWhatsApp() {
+  const ids = Object.keys(cart).filter(id => cart[id] > 0);
+  if (!ids.length) return;
+  let msg = "Hola Ferretería AMAYA, quisiera cotizar los siguientes productos:\n\n";
+  ids.forEach(id => {
+    const item = catalog.find(i => i.id == id);
+    if (item) msg += `• ${item.name} × ${cart[id]}\n`;
+  });
+  msg += "\n¿Me pueden dar el precio total?";
+  window.open("https://wa.me/50577582408?text=" + encodeURIComponent(msg), "_blank");
+}
+
+// ── CONTACT FORM ──────────────────────────────────────────────────────────────
+function sendForm() {
+  const name = document.getElementById("fname").value;
+  const phone = document.getElementById("fphone").value;
+  const msg = document.getElementById("fmsg").value;
+  if (!name) { alert("Por favor ingresa tu nombre."); return; }
+  const wa = encodeURIComponent(`Hola Ferretería AMAYA, soy ${name}.${phone ? ' Tel: ' + phone + '.' : ''} ${msg || 'Quisiera información sobre sus productos.'}`);
+  window.open("https://wa.me/50577582408?text=" + wa, "_blank");
+  document.getElementById("form-ok").style.display = "block";
+}
+
+// ── SCROLL ANIMATIONS ─────────────────────────────────────────────────────────
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("in"); });
+}, { threshold: 0.1 });
+document.querySelectorAll(".fade-up").forEach(el => obs.observe(el));
+
+// ── SEARCH ENTER KEY ──────────────────────────────────────────────────────────
+document.addEventListener("DOMContentLoaded", () => {
+  document.getElementById("searchInput").addEventListener("keydown", e => {
+    if (e.key === "Enter") applySearch();
+  });
+});
+
+// ── INIT ──────────────────────────────────────────────────────────────────────
+renderTabs();
+renderCatalog();
+</script>
+</body>
+</html>
